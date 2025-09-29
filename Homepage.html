@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MZ Manpower Agency - Your Trusted Partner in Home & Professional Care</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons (Required for social icons and star ratings) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #f8f9fa; /* Lighter background for a cleaner feel */
+        }
+        .whatsapp-button {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background-color: #25D366;
+            color: white;
+            padding: 15px;
+            border-radius: 50%;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+            transition: transform 0.3s ease;
+            z-index: 1000;
+        }
+        .whatsapp-button:hover {
+            transform: scale(1.1);
+        }
+        .hero-section {
+            /* Added a placeholder image URL for visual background effect */
+            background: linear-gradient(rgba(45, 55, 72, 0.8), rgba(45, 55, 72, 0.8)), url('https://placehold.co/1920x800/2d3748/ffffff?text=Manpower+Agency') no-repeat center center/cover;
+            background-color: #1e3a8a; /* Fallback color */
+        }
+        /* Global transition for smoother UI interactions */
+        .transition-default {
+            transition: all 0.3s ease-in-out;
+        }
+        /* Style for testimonial images to ensure they fit */
+        .testimonial-img {
+            width: 100%;
+            height: auto;
+            max-height: 350px;
+            object-fit: contain; /* ensures the full image content is visible */
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Header & Navigation -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            
+            <!-- Logo Section - Scalable SVG Icon -->
+            <div class="flex items-center space-x-2">
+                <a href="#hero" class="flex items-center space-x-3 transition-opacity duration-300 hover:opacity-80">
+                    <!-- Inline SVG Logo: Abstract MZ with colors -->
+                    <svg class="w-10 h-10" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <!-- Outer Ring (Silver/Grey look) -->
+                        <circle cx="50" cy="50" r="48" stroke="#D1D5DB" stroke-width="4"/>
+                        
+                        <!-- Dynamic Swoosh / Arc (Multi-color) -->
+                        <path d="M10 50C10 77.6142 32.3858 100 60 100" stroke="#EF4444" stroke-width="4"/>
+                        <path d="M10 50C10 22.3858 32.3858 0 60 0" stroke="#3B82F6" stroke-width="4"/>
+                        
+                        <!-- MZ Initials -->
+                        <text x="50" y="55" font-family="'Poppins', sans-serif" font-size="30" font-weight="700" text-anchor="middle" fill="#1F2937">
+                            <tspan x="40" dy="0">M</tspan>
+                            <tspan x="65" dy="0" fill="#F97316">Z</tspan>
+                        </text>
+                        
+                        <!-- Small Human Figure (Representing Manpower) -->
+                        <circle cx="50" cy="20" r="5" fill="#10B981"/>
+                        <path d="M50 25V40M40 30L60 30" stroke="#10B981" stroke-width="4" stroke-linecap="round"/>
+                    </svg>
+                    <div class="flex flex-col leading-tight">
+                        <span class="text-xl font-bold text-gray-900">MZ Manpower</span>
+                        <span class="text-xs text-blue-600 font-medium tracking-wide uppercase">AGENCY</span>
+                    </div>
+                </a>
+            </div>
+            
+            <nav class="hidden md:flex space-x-8 items-center">
+                <a href="#services" class="text-gray-600 hover:text-blue-600 transition-colors duration-300">Services</a>
+                <a href="#about" class="text-gray-600 hover:text-blue-600 transition-colors duration-300">About Us</a>
+                <a href="#testimonials" class="text-gray-600 hover:text-blue-600 transition-colors duration-300">Testimonials</a>
+                <a href="#contact" class="text-gray-600 hover:text-blue-600 transition-colors duration-300">Contact</a>
+            </nav>
+            <a href="https://wa.me/919345308508?text=Hi! I'm interested in your manpower services." target="_blank" class="hidden md:flex items-center space-x-2 bg-green-500 text-white px-5 py-2 rounded-full font-semibold hover:bg-green-600 transition-colors duration-300 transition-default">
+                <i class="fab fa-whatsapp w-5 h-5"></i>
+                <span>Chat on WhatsApp</span>
+            </a>
+            <button id="mobile-menu-btn" class="md:hidden text-gray-700 focus:outline-none">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white pb-4">
+            <a href="#services" class="block py-2 px-6 text-gray-700 hover:bg-gray-100 transition-default">Services</a>
+            <a href="#about" class="block py-2 px-6 text-gray-700 hover:bg-gray-100 transition-default">About Us</a>
+            <a href="#testimonials" class="block py-2 px-6 text-gray-700 hover:bg-gray-100 transition-default">Testimonials</a>
+            <a href="#contact" class="block py-2 px-6 text-gray-700 hover:bg-gray-100 transition-default">Contact</a>
+            <div class="px-6 mt-4">
+                 <a href="https://wa.me/919345308508?text=Hi! I'm interested in your manpower services." target="_blank" class="flex w-full items-center justify-center space-x-2 bg-green-500 text-white px-5 py-3 rounded-full font-semibold hover:bg-green-600 transition-default">
+                    <i class="fab fa-whatsapp w-5 h-5"></i>
+                    <span>Chat on WhatsApp</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section text-white py-20 md:py-32">
+            <div class="container mx-auto text-center px-4">
+                <h1 class="text-4xl md:text-6xl font-extrabold mb-4 animate-fade-in-down">Your Trusted Partner in Home and Professional Care</h1>
+                <p class="text-lg md:text-xl max-w-3xl mx-auto mb-8 animate-fade-in-up">Providing compassionate, reliable, and professional staffing for all your needs. From baby care to household help, we have you covered.</p>
+                <a href="https://wa.me/919345308508?text=Hello%2C%20I'd%20like%20to%20request%20a%20consultation." target="_blank" class="inline-block bg-green-500 hover:bg-green-600 text-white font-bold py-3 px-8 rounded-full transition duration-300 ease-in-out transform hover:scale-105 shadow-lg transition-default">
+                    Request a Consultation
+                </a>
+            </div>
+        </section>
+        
+        <!-- Why Choose Us Section -->
+        <section id="why-us" class="py-20 bg-white">
+            <div class="container mx-auto px-6 text-center">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Why Choose MZ Manpower?</h2>
+                <p class="text-gray-600 max-w-3xl mx-auto mb-12">We are dedicated to providing top-quality, reliable staffing solutions with a personal touch. Our experience speaks for itself.</p>
+                <div class="grid md:grid-cols-2 gap-8 text-center">
+                    <div class="bg-gray-100 p-8 rounded-lg shadow-md transition-default hover:bg-blue-50 hover:shadow-xl transform hover:scale-[1.01] cursor-default">
+                        <h3 class="text-5xl font-bold text-blue-600">250+</h3>
+                        <p class="text-xl text-gray-700 mt-2">Happy Clients Served</p>
+                        <p class="text-gray-500 mt-2">We have successfully matched over 250 families and businesses with the perfect candidates for their needs.</p>
+                    </div>
+                    <div class="bg-gray-100 p-8 rounded-lg shadow-md transition-default hover:bg-blue-50 hover:shadow-xl transform hover:scale-[1.01] cursor-default">
+                        <h3 class="text-5xl font-bold text-blue-600">250+</h3>
+                        <p class="text-xl text-gray-700 mt-2">Maids Placed</p>
+                        <p class="text-gray-500 mt-2">Our rigorous screening process ensures that we provide reliable and skilled maids for all household work.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="py-20">
+            <div class="container mx-auto px-6">
+                <h2 class="text-3xl md:text-4xl font-bold text-center text-gray-800 mb-12">Our Services</h2>
+                <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <!-- Service 1: Baby Caring -->
+                    <div class="bg-white p-6 rounded-lg shadow-xl text-center service-card transition-default hover:shadow-2xl hover:scale-[1.02] transform cursor-default">
+                        <div class="text-blue-600 mb-4">
+                             <svg class="w-16 h-16 mx-auto" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c1.657 0 3-1.343 3-3S13.657 2 12 2 9 3.343 9 5s1.343 3 3 3zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"></path></svg>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-2">Baby Caring</h3>
+                        <p class="text-gray-600">Expert and loving care for your little ones, giving you peace of mind.</p>
+                    </div>
+                    <!-- Service 2: Patient Caring -->
+                    <div class="bg-white p-6 rounded-lg shadow-xl text-center service-card transition-default hover:shadow-2xl hover:scale-[1.02] transform cursor-default">
+                        <div class="text-blue-600 mb-4">
+                            <svg class="w-16 h-16 mx-auto" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-2">Patient Caring</h3>
+                        <p class="text-gray-600">Compassionate and skilled caregivers for elderly or post-operative patients.</p>
+                    </div>
+                    <!-- Service 3: House Maids (Part-time) -->
+                    <div class="bg-white p-6 rounded-lg shadow-xl text-center service-card transition-default hover:shadow-2xl hover:scale-[1.02] transform cursor-default">
+                        <div class="text-blue-600 mb-4">
+                            <svg class="w-16 h-16 mx-auto" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"></path></svg>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-2">House Maids (Part-time)</h3>
+                        <p class="text-gray-600">Flexible part-time maids to assist with your daily household chores.</p>
+                    </div>
+                    <!-- Service 4: Household Works (Full-time) -->
+                    <div class="bg-white p-6 rounded-lg shadow-xl text-center service-card transition-default hover:shadow-2xl hover:scale-[1.02] transform cursor-default">
+                       <div class="text-blue-600 mb-4">
+                           <svg class="w-16 h-16 mx-auto" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h6m-6 4h6m-6 4h6"></path></svg>
+                       </div>
+                        <h3 class="text-xl font-semibold mb-2">Household Works (Full-time)</h3>
+                        <p class="text-gray-600">Dedicated full-time help for all your household management needs.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Us Section -->
+        <section id="about" class="py-20 bg-white">
+            <div class="container mx-auto px-6 text-center">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">About MZ Manpower Agency</h2>
+                <p class="text-gray-600 max-w-3xl mx-auto">
+                    Welcome to MZ Manpower Agency, where our mission is to provide reliable and compassionate care for your loved ones and your home. We understand the trust you place in us, and we are dedicated to connecting you with skilled, professional, and thoroughly vetted individuals. From expert baby care to attentive patient support and diligent house maids, we ensure a perfect match for your family's unique needs. At MZ Manpower, we don't just fill positions; we build relationships.
+                </p>
+            </div>
+        </section>
+        
+        <!-- Testimonials Section - Now Using Images from WhatsApp Uploads -->
+        <section id="testimonials" class="py-20 bg-gray-900 text-white">
+            <div class="container mx-auto px-6">
+                <h2 class="text-3xl md:text-4xl font-bold text-center text-white mb-12">Client Feedback (WhatsApp Screenshots)</h2>
+                <div id="testimonial-cards" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Testimonial Cards will be injected here by JavaScript -->
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-20 bg-white">
+            <div class="container mx-auto px-6 text-center">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Get In Touch</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto mb-8">
+                    Ready to find the perfect help for your home? Contact us today for a free, no-obligation consultation.
+                </p>
+                <a href="https://wa.me/919345308508?text=Hello! I would like to inquire about your services." target="_blank" class="whatsapp-button inline-block bg-green-500 hover:bg-green-600 text-white font-bold py-4 px-8 rounded-full transition duration-300 ease-in-out transform hover:scale-105 shadow-lg transition-default">
+                    <i class="fab fa-whatsapp mr-2"></i> Chat With Us on WhatsApp
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer - Updated with Social Links -->
+    <footer class="p-8 text-center bg-gray-900 border-t border-gray-700">
+        <p class="text-gray-400">&copy; 2024 MZ Manpower. All rights reserved.</p>
+        <div class="mt-4 space-x-4">
+            <!-- Replace '#' with actual links -->
+            <a href="#" class="text-gray-400 hover:text-white transition duration-300 transition-default"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="text-gray-400 hover:text-white transition duration-300 transition-default"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" class="text-gray-400 hover:text-white transition duration-300 transition-default"><i class="fab fa-twitter"></i></a>
+        </div>
+    </footer>
+
+    <script>
+        // Data for testimonials, now including the file path for the uploaded images
+        const testimonials = [
+            {
+                name: "Client 1",
+                comment: "Excellent service and a great match for our baby care needs!",
+                rating: 5,
+                imageSrc: 'uploaded:C:\Users\91877\Downloads\MZ Manpower Agency\Images\WhatsApp Image 2025-09-22 at 13.55.42_6d3c976a.jpg-df39a5a6-6636-4dc0-bf42-8ad195ce824c'
+            },
+            {
+                name: "Client 2",
+                comment: "Very happy with the professionalism and care provided.",
+                rating: 5,
+                imageSrc: 'uploaded:C:\Users\91877\Downloads\MZ Manpower Agency\Images\WhatsApp Image 2025-09-22 at 14.00.28_de388129.jpg-40e297b8-13cf-43ea-a6e4-96271e233928'
+            },
+            {
+                name: "Client 3",
+                comment: "The full-time household help has been a huge difference maker.",
+                rating: 5,
+                imageSrc: 'uploaded:WhatsApp Image 2025-09-22 at 14.04.34_229fff2b.jpg-75ffdf0a-8ddc-4d78-998b-2f43af77c999'
+            },
+            {
+                name: "Client 4",
+                comment: "Reliable and punctual staff. Highly recommend their services.",
+                rating: 4,
+                imageSrc: 'uploaded:WhatsApp Image 2025-09-22 at 14.07.45_5e8e7fe7.jpg-82fb7e43-19f6-47dc-85d4-97fca2b6b8ed'
+            },
+            {
+                name: "Client 5",
+                comment: "The patient care worker was compassionate and skilled.",
+                rating: 5,
+                imageSrc: 'uploaded:WhatsApp Image 2025-09-22 at 14.00.28_d9c04a0a.jpg-bb765f87-d757-46ca-ac65-64010e729ffb'
+            },
+            {
+                name: "Client 6",
+                comment: "Top-notch screening process ensured a great match for us.",
+                rating: 5,
+                imageSrc: 'https://placehold.co/600x400/1F2937/FFFFFF?text=More+Reviews+Coming+Soon' // Placeholder for consistency
+            }
+        ];
+
+        function displayTestimonials() {
+            const testimonialsContainer = document.getElementById('testimonial-cards');
+            if (!testimonialsContainer) {
+                console.error("Testimonials container not found!");
+                return;
+            }
+            
+            testimonialsContainer.innerHTML = ''; 
+
+            testimonials.forEach(testimonial => {
+                const testimonialCard = document.createElement('div');
+                // Removed the standard text-based content to prioritize the image
+                testimonialCard.className = 'bg-gray-800 rounded-xl shadow-xl transition duration-300 hover:shadow-2xl hover:scale-[1.02] transform transition-default overflow-hidden'; 
+                
+                let starsHtml = '';
+                for (let i = 0; i < 5; i++) {
+                    if (i < testimonial.rating) {
+                        starsHtml += '<i class="fas fa-star text-yellow-400 text-sm"></i>';
+                    } else {
+                        starsHtml += '<i class="far fa-star text-gray-600 text-sm"></i>';
+                    }
+                }
+                
+                // New card structure with the image at the top
+                testimonialCard.innerHTML = `
+                    <div class="p-2 bg-white flex items-center justify-center">
+                        <img src="${testimonial.imageSrc}" alt="WhatsApp Testimonial from ${testimonial.name}" class="testimonial-img rounded-lg shadow-md" onerror="this.onerror=null;this.src='https://placehold.co/400x300/FEE2E2/EF4444?text=Image+Unavailable';">
+                    </div>
+                    <div class="p-4">
+                        <p class="text-sm text-gray-300 italic mb-3">"${testimonial.comment}"</p>
+                        <div class="flex items-center justify-between pt-2 border-t border-gray-700">
+                            <p class="text-lg font-semibold text-white">${testimonial.name}</p>
+                            <div class="flex items-center space-x-1">${starsHtml}</div>
+                        </div>
+                    </div>
+                `;
+                testimonialsContainer.appendChild(testimonialCard);
+            });
+        }
+        
+        // Run the testimonial function after the DOM is fully loaded
+        document.addEventListener('DOMContentLoaded', displayTestimonials);
+
+        // Mobile menu functionality (using the correct ID: mobile-menu-btn)
+        document.getElementById('mobile-menu-btn').addEventListener('click', function() {
+            document.getElementById('mobile-menu').classList.toggle('hidden');
+        });
+        
+        // Ensure menu closes on click for single-page navigation
+        document.querySelectorAll('#mobile-menu a').forEach(item => {
+            item.addEventListener('click', () => {
+                document.getElementById('mobile-menu').classList.add('hidden');
+            });
+        });
+    </script>
+</body>
+</html>
